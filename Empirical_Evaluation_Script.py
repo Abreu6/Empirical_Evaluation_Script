@@ -250,8 +250,8 @@ def analyze_death_distribution(df, column="DTA_OBITO"):
 # ----------------------------------------
 
 def main():
-    real_path = "final dataset 30k.csv"
-    synth_path = "synthetic_data - OUTPUT RESULTADO FINAL FORMATO LARGO.csv"
+    real_path = "real_dataset.csv"  #colocar o dataset real que queremos como input
+    synth_path = "synthetic_dataset.csv" #colocar o dataset sintético que queremos avaliar
 
 
     real_df, synth_df = load_datasets(real_path, synth_path)
@@ -322,3 +322,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
